@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Nexus",
+  "description": "A multimodal AI workbench demonstrating Real-time Live API (Audio/Video), Chat, and Media Generation capabilities using the Google GenAI SDK.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
